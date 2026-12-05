@@ -1,0 +1,10 @@
+{
+  "name": "pukiwiki-dev",
+  "private": true,
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "dev": "php -S localhost:8080 -t src",
+    "lint": "npm --prefix src test",
+    "lint:php": "node scripts/php-lint.js"
+  }
+}
